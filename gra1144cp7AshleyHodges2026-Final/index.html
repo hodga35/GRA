@@ -1,0 +1,262 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Travelocity| Ashley Hodges</title>
+<style type="text/css">
+		
+		body
+		{margin: 0;
+			background-image: url("main.jpeg");
+		height: 100vh;
+		background-size: cover;
+		background-position: center center;
+		
+		}
+	header {
+    height: 72px;
+    background-color:#ffe05c;
+}
+	wrapper{
+	width: 1366px;
+	margin: auto;
+	display: block;
+	height: 700px;
+	background-color: rgba(255,255,255,0,50);
+	}
+	
+	header {
+  display: flex;
+  align-items: center;
+  height: 72px;
+  padding: 0 20px;
+}
+
+header img {
+  display: block;
+  width: 150px;
+  height: auto;
+  max-height: 120px;
+  object-fit: contain;
+  object-position: left center;
+}
+		
+    #tab1 #tab2 url {
+    border: none;
+    background-color: #6877BE;
+}
+	#tabs1 #tabs2 {
+	background-color: transparent;
+	background-image: none;
+		
+	}
+
+}
+	
+	#Tabs1 {
+  background: #fff;
+  color: #171d3b;
+  border: 1px solid #dce1ea;
+  border-radius: 16px;
+}
+
+#Tabs1 .ui-tabs-nav {
+  background: #f3f5fa;
+  border: 0;
+}
+
+#Tabs1  .ui-tabs-nav li {
+  background: transparent;
+  border: 0;
+}
+
+#Tabs1  .ui-tabs-nav li a {
+  color: #171d3b;
+}
+	
+#Tabs1  .ui-tabs-nav .ui-tabs-active {
+  background: #ffe05c;
+  border-radius: 8px;
+}
+
+#tabs-1 input {
+  background: #fff;
+  color: #171d3b;
+  border: 1px solid #9aa6bb;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+#tabs-1 input::placeholder {
+  color: #535f73;
+}
+
+#tabs-1 input:focus-visible {
+  outline: 2px solid #2755b8;
+  outline-offset: 2px;
+}
+	.ui-accordion .ui-accordion-header.ui-state-active {
+  background: #171d3b;
+  border-color: #171d3b;
+  color: white;
+}
+	#Tabs1 button[type="button"] {
+  background-color: #142a42;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  min-height: 44px;
+  padding: 0 24px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#Tabs1 button[type="button"]:hover {
+  background-color: #12665f;
+}
+	#tabs-2 > p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+#tabs-2 input {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #aabdc4;
+  border-radius: 8px;
+  background: white;
+  color: #142a42;
+  font: inherit;
+}
+
+#tabs-2 input[type="number"] {
+  width: 170px;
+}
+
+#tabs-2 button {
+  min-height: 44px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 24px;
+  background: #142a42;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#tabs-2 button:hover {
+  background: #12665f;
+}
+	header nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+	margin-left: auto;
+	font-size: 15px;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+		
+	
+}
+	header a {
+  color: black;
+  text-decoration: none;
+}
+	header a:hover {
+  color: #003b71;
+  text-decoration: underline;
+}
+
+</style>
+	<link href="jQueryAssets/jquery-ui.theme.min.css" rel="stylesheet" type="text/css">
+	<link href="jQueryAssets/jquery-ui.min.css" rel="stylesheet" type="text/css">
+	<link href="jQueryAssets/jquery-ui.structure.min.css" rel="stylesheet" type="text/css">
+<script src="jQueryAssets/jquery-3.7.1.min.js"></script>
+<script src="jQueryAssets/jquery-ui.min.js"></script>
+</head>
+
+<body>
+
+<header>
+  <img src="expedia-logo.png" alt="expedia" width="150">
+	<nav>
+        <a href="#">Home</a>
+        <a href="#">Trips</a>
+        <a href="#">Support</a>
+        <a href="#" id="signin">Sign in</a>
+    </nav>
+</header>
+<script type="text/javascript">
+$(function() {
+	$( "#Accordion1" ).accordion(); 
+});
+</script>
+</body>
+<wrapper>
+<div id="Tabs1">
+  <ul>
+    <li><a href="#tabs-1">Hotels</a></li>
+    <li><a href="#tabs-2">Flights</a></li>
+    <li><a href="#tabs-3">Cars</a></li>
+    <li><a href="#tabs-4">Activities</a></li>
+    <li><a href="#tabs-5">Cruises</a></li>
+  </ul>
+  <div id="tabs-1">
+    <p>
+  <input type="text" placeholder="Leaving from" aria-label="Leaving from">
+  <input type="text" placeholder="Going to" aria-label="Going to">
+  <input type="date" aria-label="Start date">
+  <input type="date" aria-label="End date">
+  <input type="number" min="1" placeholder=" Number of Travelers" aria-label="">
+ <button type="button">Search</button>
+</p>
+	  
+  </div>
+	<div id="tabs-2">
+    <p>
+  <input type="text" placeholder="Leaving from" aria-label="Leaving from">
+  <input type="text" placeholder="Going to" aria-label="Going to">
+  <input type="date" aria-label="Start date">
+  <input type="date" aria-label="End date">
+  <input type="number" min="1" placeholder=" Number of Travelers" aria-label="">
+<button type="button">Search</button>
+		</p>
+  <div id="tabs-3">
+  </div>
+  <div id="tabs-4">
+    <p>Content 5</p>
+  </div>
+  <div id="tabs-5">
+    <p>Content 2</p>
+  </div>
+</div>
+	<h2>Travel Deals</h2>
+  <div id="Accordion1">
+  <h3><a href="#">Beach Getaways</a></h3>
+  <div>
+    <p>Spend a weekend by the water in Key West or Clearwater.</p>
+  </div>
+  <h3><a href="#">Weekend Flights</a></h3>
+  <div>
+    <p>Explore quick trips from Fort Lauderdale to Atlanta, Nashville, or New Orleans.</p>
+  </div>
+  <h3><a href="#">Florida Road Trips</a></h3>
+  <div>
+    <p>Pick up a rental car and explore St. Augustine or Sarasota.</p>
+  </div>
+</div> 
+<script>
+  $(function () {
+    $("#Tabs1").tabs();
+    $("#Accordion1").accordion();
+  });
+</script>
+  </div>
+</wrapper>
+</html>
